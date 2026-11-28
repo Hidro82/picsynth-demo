@@ -1,0 +1,6 @@
+include LICENSE LICENSE-DATA CITATION.cff .zenodo.json README.md THIRD_PARTY_NOTICES.md
+recursive-include examples/demo *.yaml *.json *.gds *.jpg *.svg
+recursive-include recipes *.yaml
+recursive-include tests *.py *.yaml
+recursive-include scripts *.py
+global-exclude *.pyc

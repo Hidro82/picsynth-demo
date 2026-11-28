@@ -1,0 +1,40 @@
+schema: picsynth.generator_recipe.v1
+architecture: full_no_grating_no_edges
+training:
+  epochs: 30
+  batch: 32
+  workers: 4
+  device: auto
+  seed: 0
+  validation_seed: 42
+  crop_size: 256
+  patches_per_frame: 4
+  validation_crops_per_frame: 2
+  frame_cache_gb: 32.0
+  frames_per_batch: 8
+  foreground_probability: 0.75
+  facet_probability: 0.1
+  base_channels: 32
+  layout_resample_mode: area
+  condition_spade_on_style: true
+  appearance_dim: 8
+  discriminator_channels: 32
+  discriminator_scales: 3
+  discriminator_layers: 4
+  lr_g: 0.0002
+  lr_d: 0.0002
+  lambda_adversarial: 1.0
+  lambda_feature_matching: 10.0
+  lambda_low_frequency: 5.0
+  blur_kernel: 17
+  validation_batches: 25
+  preview_rows: 8
+  log_every: 25
+  max_steps: 0
+  loss_mode: perceptual
+  lambda_pixel: 1.0
+  lambda_perceptual: 1.0
+  adversarial_warmup_epochs: 0
+  r1_gamma: 0.0
+  amp: true
+  deterministic: true

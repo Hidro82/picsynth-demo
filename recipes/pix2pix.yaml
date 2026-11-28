@@ -1,0 +1,9 @@
+schema: picsynth.generator_recipe.v1
+architecture: pix2pix
+training:
+  seed: 0
+  epochs: 30
+  batch: 16
+  base: 64
+  workers: 2
+  device: cuda

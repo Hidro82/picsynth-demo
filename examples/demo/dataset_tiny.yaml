@@ -1,0 +1,395 @@
+schema: picsynth.generator_dataset.v1
+designs:
+  demo: design.yaml
+style_vocab:
+  camera:
+  - primary_camera
+  illumination:
+  - dark
+  - light
+  - normal
+  - unknown
+  color:
+  - green
+  - yellow
+defaults:
+  design: demo
+  size_px:
+  - 2560
+  - 2560
+  supersample: 4
+  disabled_channels:
+  - metal
+  - oxide_opening
+  - dummy_fill
+  annotation:
+    boundary_um:
+    - - 5016.033203125
+      - -24.336669921875
+    - - 5013.6318359375
+      - 2727.6142578125
+    - - 5013.3193359375
+      - 3085.7060546875
+    - - 5007.298828125
+      - 5034.1005859375
+    - - 2972.4931640625
+      - 5036.64501953125
+    - - -20.90869140625
+      - 5038.35302734375
+    - - -27.829833984375
+      - 3068.34619140625
+    - - -18.767578125
+      - -28.730224609375
+    - - 2875.7529296875
+      - -30.5244140625
+    facet_types:
+    - diced
+    - diced
+    - diced
+    - diced
+    - diced
+    - diced
+    - diced
+    - diced
+    - diced
+frames:
+- id: demo_0001
+  split: train
+  image: images/demo_0001.jpg
+  transform_um_to_px:
+  - - 0.6497439662495738
+    - 0.0017010296121294575
+    - 1253.7724206701455
+  - - 0.0017010296121294575
+    - -0.6497439662495738
+    - 4522.003397833345
+  imaging:
+    camera: primary_camera
+    illumination: normal
+    color: green
+    numeric:
+      route_x_over_fov:
+        value: -0.0
+        valid: 1.0
+      route_y_over_fov:
+        value: -0.0
+        valid: 1.0
+      metal_present:
+        value: 0.0
+        valid: 1.0
+      background_r:
+        value: 1.0
+        valid: 1.0
+      background_g:
+        value: 0.9921568632125854
+        valid: 1.0
+      background_b:
+        value: 0.41960787773132324
+        valid: 1.0
+  annotation: {}
+- id: demo_0015
+  split: train
+  image: images/demo_0015.jpg
+  transform_um_to_px:
+  - - 0.6497439662495738
+    - 0.0017010296121294575
+    - -45.71996511665634
+  - - 0.0017010296121294575
+    - -0.6497439662495738
+    - 3222.5110120465433
+  imaging:
+    camera: primary_camera
+    illumination: normal
+    color: green
+    numeric:
+      route_x_over_fov:
+        value: 0.5076142131979695
+        valid: 1.0
+      route_y_over_fov:
+        value: -0.5076142131979695
+        valid: 1.0
+      metal_present:
+        value: 0.0
+        valid: 1.0
+      background_r:
+        value: 0.8509804010391235
+        valid: 1.0
+      background_g:
+        value: 0.8901960849761963
+        valid: 1.0
+      background_b:
+        value: 0.2627451419830322
+        valid: 1.0
+  annotation: {}
+- id: demo_0016
+  split: train
+  image: images/demo_0016.jpg
+  transform_um_to_px:
+  - - 0.6497439662495738
+    - 0.0017010296121294575
+    - -45.71996511665634
+  - - 0.0017010296121294575
+    - -0.6497439662495738
+    - 2572.7648191531425
+  imaging:
+    camera: primary_camera
+    illumination: normal
+    color: green
+    numeric:
+      route_x_over_fov:
+        value: 0.5076142131979695
+        valid: 1.0
+      route_y_over_fov:
+        value: -0.7614213197969543
+        valid: 1.0
+      metal_present:
+        value: 0.0
+        valid: 1.0
+      background_r:
+        value: 0.772549033164978
+        valid: 1.0
+      background_g:
+        value: 0.8039215803146362
+        valid: 1.0
+      background_b:
+        value: 0.20000004768371582
+        valid: 1.0
+  annotation: {}
+- id: demo_0023
+  split: train
+  image: images/demo_0023.jpg
+  transform_um_to_px:
+  - - 0.6497439662495738
+    - 0.0017010296121294575
+    - -695.4661580100574
+  - - 0.0017010296121294575
+    - -0.6497439662495738
+    - 3872.257204939944
+  imaging:
+    camera: primary_camera
+    illumination: normal
+    color: green
+    numeric:
+      route_x_over_fov:
+        value: 0.7614213197969543
+        valid: 1.0
+      route_y_over_fov:
+        value: -0.25380710659898476
+        valid: 1.0
+      metal_present:
+        value: 0.0
+        valid: 1.0
+      background_r:
+        value: 0.9607843160629272
+        valid: 1.0
+      background_g:
+        value: 0.9686274528503418
+        valid: 1.0
+      background_b:
+        value: 0.32549023628234863
+        valid: 1.0
+  annotation: {}
+- id: demo_0030
+  split: train
+  image: images/demo_0030.jpg
+  transform_um_to_px:
+  - - 0.6497439662495738
+    - 0.0017010296121294575
+    - -1345.2123509034582
+  - - 0.0017010296121294575
+    - -0.6497439662495738
+    - 1273.2724333663398
+  imaging:
+    camera: primary_camera
+    illumination: normal
+    color: green
+    numeric:
+      route_x_over_fov:
+        value: 1.015228426395939
+        valid: 1.0
+      route_y_over_fov:
+        value: -1.2690355329949239
+        valid: 1.0
+      metal_present:
+        value: 0.0
+        valid: 1.0
+      background_r:
+        value: 1.0
+        valid: 1.0
+      background_g:
+        value: 0.9921568632125854
+        valid: 1.0
+      background_b:
+        value: 0.41960787773132324
+        valid: 1.0
+  annotation: {}
+- id: demo_0049
+  split: train
+  image: images/demo_0049.jpg
+  transform_um_to_px:
+  - - 0.6497439662495738
+    - 0.0017010296121294575
+    - -45.71996511665634
+  - - 0.0017010296121294575
+    - -0.6497439662495738
+    - 4522.003397833345
+  imaging:
+    camera: primary_camera
+    illumination: light
+    color: green
+    numeric:
+      route_x_over_fov:
+        value: 0.5076142131979695
+        valid: 1.0
+      route_y_over_fov:
+        value: -0.0
+        valid: 1.0
+      metal_present:
+        value: 0.0
+        valid: 1.0
+      background_r:
+        value: 1.0
+        valid: 1.0
+      background_g:
+        value: 1.0
+        valid: 1.0
+      background_b:
+        value: 1.0
+        valid: 1.0
+  annotation: {}
+- id: demo_0051
+  split: train
+  image: images/demo_0051.jpg
+  transform_um_to_px:
+  - - 0.6497439662495738
+    - 0.0017010296121294575
+    - -45.71996511665634
+  - - 0.0017010296121294575
+    - -0.6497439662495738
+    - 3222.5110120465433
+  imaging:
+    camera: primary_camera
+    illumination: light
+    color: green
+    numeric:
+      route_x_over_fov:
+        value: 0.5076142131979695
+        valid: 1.0
+      route_y_over_fov:
+        value: -0.5076142131979695
+        valid: 1.0
+      metal_present:
+        value: 0.0
+        valid: 1.0
+      background_r:
+        value: 1.0
+        valid: 1.0
+      background_g:
+        value: 1.0
+        valid: 1.0
+      background_b:
+        value: 1.0
+        valid: 1.0
+  annotation: {}
+- id: demo_0087
+  split: train
+  image: images/demo_0087.jpg
+  transform_um_to_px:
+  - - 0.6497439662495738
+    - 0.0017010296121294575
+    - -45.71996511665634
+  - - 0.0017010296121294575
+    - -0.6497439662495738
+    - 3222.5110120465433
+  imaging:
+    camera: primary_camera
+    illumination: dark
+    color: green
+    numeric:
+      route_x_over_fov:
+        value: 0.5076142131979695
+        valid: 1.0
+      route_y_over_fov:
+        value: -0.5076142131979695
+        valid: 1.0
+      metal_present:
+        value: 0.0
+        valid: 1.0
+      background_r:
+        value: -0.6313725709915161
+        valid: 1.0
+      background_g:
+        value: -0.5921568870544434
+        valid: 1.0
+      background_b:
+        value: -0.8196078538894653
+        valid: 1.0
+  annotation: {}
+- id: demo_0009
+  split: validation
+  image: images/demo_0009.jpg
+  transform_um_to_px:
+  - - 0.6497439662495738
+    - 0.0017010296121294575
+    - 604.0262277767447
+  - - 0.0017010296121294575
+    - -0.6497439662495738
+    - 2572.7648191531425
+  imaging:
+    camera: primary_camera
+    illumination: normal
+    color: green
+    numeric:
+      route_x_over_fov:
+        value: 0.25380710659898476
+        valid: 1.0
+      route_y_over_fov:
+        value: -0.7614213197969543
+        valid: 1.0
+      metal_present:
+        value: 0.0
+        valid: 1.0
+      background_r:
+        value: 0.9764705896377563
+        valid: 1.0
+      background_g:
+        value: 0.9372549057006836
+        valid: 1.0
+      background_b:
+        value: 0.3176470994949341
+        valid: 1.0
+  annotation: {}
+- id: demo_0065
+  split: validation
+  image: images/demo_0065.jpg
+  transform_um_to_px:
+  - - 0.6497439662495738
+    - 0.0017010296121294575
+    - -1345.2123509034582
+  - - 0.0017010296121294575
+    - -0.6497439662495738
+    - 1923.018626259741
+  imaging:
+    camera: primary_camera
+    illumination: light
+    color: green
+    numeric:
+      route_x_over_fov:
+        value: 1.015228426395939
+        valid: 1.0
+      route_y_over_fov:
+        value: -1.015228426395939
+        valid: 1.0
+      metal_present:
+        value: 0.0
+        valid: 1.0
+      background_r:
+        value: 1.0
+        valid: 1.0
+      background_g:
+        value: 1.0
+        valid: 1.0
+      background_b:
+        value: 1.0
+        valid: 1.0
+  annotation: {}

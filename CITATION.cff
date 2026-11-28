@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: Please cite this software when using the code or demonstration data.
+type: software
+title: "PicSynth: layout-conditioned microscopy image synthesis (demonstration)"
+version: 1.0.0
+date-released: 2026-11-28
+repository-code: https://github.com/Hidro82/picsynth-demo
+url: https://github.com/Hidro82/picsynth-demo
+license: MIT
+keywords:
+  - photonic integrated circuits
+  - microscopy
+  - image synthesis
+  - layout conditioning
+authors:
+  - family-names: Lazarev
+    given-names: Aleksandr
+    affiliation: Skolkovo Institute of Science and Technology
+  - family-names: Sorokovykh
+    given-names: Dmitrii
+    affiliation: Skolkovo Institute of Science and Technology
+  - family-names: Arkhipov
+    given-names: Sergei
+    affiliation: Skolkovo Institute of Science and Technology
+  - family-names: Savchenko
+    given-names: Fyodor
+    affiliation: Skolkovo Institute of Science and Technology
+  - family-names: Gabidullin
+    given-names: Aidar
+    affiliation: Skolkovo Institute of Science and Technology
+  - family-names: Shishkin
+    given-names: Anton
+    affiliation: Skolkovo Institute of Science and Technology
+  - family-names: Zheltikov
+    given-names: Vladimir
+    affiliation: Skolkovo Institute of Science and Technology
+  - family-names: Orlikovskiy
+    given-names: Nikolay
+    affiliation: Skolkovo Institute of Science and Technology
+  - family-names: Denisov
+    given-names: Alexey
+    affiliation: Skolkovo Institute of Science and Technology
+  - family-names: Rykovanov
+    given-names: Sergey
+    affiliation: Skolkovo Institute of Science and Technology
+contact:
+  - family-names: Lazarev
+    given-names: Aleksandr
+    email: A.Lazarev@skoltech.ru

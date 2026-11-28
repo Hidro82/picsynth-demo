@@ -1,0 +1,206 @@
+schema: picsynth.generator_dataset.v1
+designs:
+  demo: design.yaml
+style_vocab:
+  camera:
+  - demo_camera
+  illumination:
+  - normal
+  - dark
+  - light
+  - unknown
+  color:
+  - green
+  - yellow
+defaults:
+  design: demo
+  size_px:
+  - 320
+  - 320
+  supersample: 4
+  imaging:
+    camera: demo_camera
+    illumination: normal
+    color: green
+    numeric:
+      route_x_over_fov: null
+      route_y_over_fov: null
+      metal_present: 1.0
+    background_rgb: measure
+  annotation:
+    boundary_um:
+    - - 0
+      - 0
+    - - 4000
+      - 0
+    - - 4000
+      - 320
+    - - 0
+      - 320
+    facet_types:
+    - polished
+    - diced
+    - metal_damaged
+    - unobserved
+    couplers_um:
+    - centroid:
+      - 262.5
+      - 70
+      pitch_um: 0.63
+      angle_deg: 0.0
+      duty: 0.5
+    - centroid:
+      - 662.5
+      - 70
+      pitch_um: 0.63
+      angle_deg: 0.0
+      duty: 0.5
+    - centroid:
+      - 1062.5
+      - 70
+      pitch_um: 0.63
+      angle_deg: 0.0
+      duty: 0.5
+    - centroid:
+      - 1462.5
+      - 70
+      pitch_um: 0.63
+      angle_deg: 0.0
+      duty: 0.5
+    - centroid:
+      - 1862.5
+      - 70
+      pitch_um: 0.63
+      angle_deg: 0.0
+      duty: 0.5
+    - centroid:
+      - 2262.5
+      - 70
+      pitch_um: 0.63
+      angle_deg: 0.0
+      duty: 0.5
+    - centroid:
+      - 2662.5
+      - 70
+      pitch_um: 0.63
+      angle_deg: 0.0
+      duty: 0.5
+    - centroid:
+      - 3062.5
+      - 70
+      pitch_um: 0.63
+      angle_deg: 0.0
+      duty: 0.5
+    - centroid:
+      - 3462.5
+      - 70
+      pitch_um: 0.63
+      angle_deg: 0.0
+      duty: 0.5
+    - centroid:
+      - 3862.5
+      - 70
+      pitch_um: 0.63
+      angle_deg: 0.0
+      duty: 0.5
+frames:
+- id: frame_00
+  split: train
+  image: images/frame_00.png
+  transform_um_to_px:
+  - - 1.0
+    - 0.0
+    - -0.0
+  - - 0.0
+    - -1.0
+    - 319.0
+- id: frame_01
+  split: train
+  image: images/frame_01.png
+  transform_um_to_px:
+  - - 1.0
+    - 0.0
+    - -400.0
+  - - 0.0
+    - -1.0
+    - 319.0
+- id: frame_02
+  split: train
+  image: images/frame_02.png
+  transform_um_to_px:
+  - - 1.0
+    - 0.0
+    - -800.0
+  - - 0.0
+    - -1.0
+    - 319.0
+- id: frame_03
+  split: train
+  image: images/frame_03.png
+  transform_um_to_px:
+  - - 1.0
+    - 0.0
+    - -1200.0
+  - - 0.0
+    - -1.0
+    - 319.0
+- id: frame_04
+  split: train
+  image: images/frame_04.png
+  transform_um_to_px:
+  - - 1.0
+    - 0.0
+    - -1600.0
+  - - 0.0
+    - -1.0
+    - 319.0
+- id: frame_05
+  split: train
+  image: images/frame_05.png
+  transform_um_to_px:
+  - - 1.0
+    - 0.0
+    - -2000.0
+  - - 0.0
+    - -1.0
+    - 319.0
+- id: frame_06
+  split: train
+  image: images/frame_06.png
+  transform_um_to_px:
+  - - 1.0
+    - 0.0
+    - -2400.0
+  - - 0.0
+    - -1.0
+    - 319.0
+- id: frame_07
+  split: train
+  image: images/frame_07.png
+  transform_um_to_px:
+  - - 1.0
+    - 0.0
+    - -2800.0
+  - - 0.0
+    - -1.0
+    - 319.0
+- id: frame_08
+  split: validation
+  image: images/frame_08.png
+  transform_um_to_px:
+  - - 1.0
+    - 0.0
+    - -3200.0
+  - - 0.0
+    - -1.0
+    - 319.0
+- id: frame_09
+  split: test
+  image: images/frame_09.png
+  transform_um_to_px:
+  - - 1.0
+    - 0.0
+    - -3600.0
+  - - 0.0
+    - -1.0
+    - 319.0

@@ -1,0 +1,26 @@
+schema: picsynth.generator_design.v1
+id: demo
+layout: demo.gds
+top_cell: DEMO
+layers:
+  1/1000:
+    channels:
+    - grating
+  4/1100:
+    channels:
+    - lithography_marker
+  6/1100:
+    channels:
+    - structure
+  7/1000:
+    channels:
+    - structure_outline
+  8/0:
+    channels:
+    - text
+  10/1000:
+    channels:
+    - lithography_marker
+  11/1000:
+    channels:
+    - lithography_marker

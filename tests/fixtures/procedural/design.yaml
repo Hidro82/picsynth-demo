@@ -1,0 +1,29 @@
+schema: picsynth.generator_design.v1
+id: demo
+layout: demo.gds
+top_cell: DEMO
+layers:
+  1/0:
+    channels:
+    - structure
+  2/0:
+    channels:
+    - structure_outline
+  3/0:
+    channels:
+    - grating
+  4/0:
+    channels:
+    - metal
+  5/0:
+    channels:
+    - text
+  6/0:
+    channels:
+    - lithography_marker
+  7/0:
+    channels:
+    - dummy_fill
+  8/0:
+    channels:
+    - oxide_opening

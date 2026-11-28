@@ -1,0 +1,64 @@
+{
+  "title": "PicSynth: layout-conditioned microscopy image synthesis (demonstration)",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "description": "<p>Layout-conditioned microscopy image synthesis with a SPADE generator, pix2pix baseline and a 432-image paired demonstration dataset.</p><p>Code, recipes, tests and documentation are licensed under the <a href=\"https://github.com/Hidro82/picsynth-demo/blob/main/LICENSE\">MIT License</a>. Photographs, GDS layout, registration data, annotations and previews in examples/demo/ are licensed under <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>; see <a href=\"https://github.com/Hidro82/picsynth-demo/blob/main/LICENSE-DATA\">LICENSE-DATA</a>. Third-party dependencies and separately downloaded pretrained weights retain their own terms. No pretrained weights or trained generator checkpoints are included.</p>",
+  "creators": [
+    {
+      "name": "Lazarev, Aleksandr",
+      "affiliation": "Skolkovo Institute of Science and Technology"
+    },
+    {
+      "name": "Sorokovykh, Dmitrii",
+      "affiliation": "Skolkovo Institute of Science and Technology"
+    },
+    {
+      "name": "Arkhipov, Sergei",
+      "affiliation": "Skolkovo Institute of Science and Technology"
+    },
+    {
+      "name": "Savchenko, Fyodor",
+      "affiliation": "Skolkovo Institute of Science and Technology"
+    },
+    {
+      "name": "Gabidullin, Aidar",
+      "affiliation": "Skolkovo Institute of Science and Technology"
+    },
+    {
+      "name": "Shishkin, Anton",
+      "affiliation": "Skolkovo Institute of Science and Technology"
+    },
+    {
+      "name": "Zheltikov, Vladimir",
+      "affiliation": "Skolkovo Institute of Science and Technology"
+    },
+    {
+      "name": "Orlikovskiy, Nikolay",
+      "affiliation": "Skolkovo Institute of Science and Technology"
+    },
+    {
+      "name": "Denisov, Alexey",
+      "affiliation": "Skolkovo Institute of Science and Technology"
+    },
+    {
+      "name": "Rykovanov, Sergey",
+      "affiliation": "Skolkovo Institute of Science and Technology"
+    }
+  ],
+  "keywords": [
+    "photonic integrated circuits",
+    "microscopy",
+    "image synthesis",
+    "layout conditioning"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Hidro82/picsynth-demo",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+schema: picsynth.ablation_suite.v1
+base_recipe: full.yaml
+modes:
+- full
+- semantic
+- semantic_grating
+- full_no_grating
+- full_no_grating_no_edges
+- full_no_grating_no_die
+- full_no_grating_no_position
+seeds:
+- 0
+- 7
+- 42

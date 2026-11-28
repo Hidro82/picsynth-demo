@@ -1,0 +1,9 @@
+schema: picsynth.ablation_suite.v1
+base_recipe: demo.yaml
+modes:
+- full
+- full_no_grating
+- full_no_grating_no_edges
+- semantic
+seeds:
+- 0
